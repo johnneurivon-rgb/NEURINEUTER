@@ -7,18 +7,18 @@ __pycache__/
 .venv/
 venv/
 
-# Testing and linting
+# Testing
 .pytest_cache/
 .ruff_cache/
 .coverage
 
-# Build artifacts
+# Build files
 dist/
 build/
 
-# Environment secrets
+# Secrets
 .env
 
-# Editor files
+# Editors
 .vscode/
 .idea/
